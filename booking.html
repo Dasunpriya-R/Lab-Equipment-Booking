@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Booking - Quantum Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <div class="container">
+      <span>ISLAND-WIDE Equipment Access</span>
+      <div class="top-right">
+        <a href="login.html">Login / Register</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+
+
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Quantum Labs</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="equipment.html">Equipment</a></li>
+          <li><a href="booking.html" class="active">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+
+  <header class="navbar">
+    <div class="container">
+      <div class="search-container">
+        <select>
+          <option>All</option>
+          <option>Physics</option>
+          <option>Chemistry</option>
+          <option>Biology</option>
+        </select>
+        <input type="text" placeholder="I'm looking for..." />
+        <button>Search</button>
+      </div>
+      <div class="nav-icons">
+        <a href="cart.html">🛒 <span id="cart-count">0</span></a>
+        <a href="login.html">👤 Log in</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- items tika -->
+  <section class="home-intro animate-on-scroll">
+    <h2>Reserve Equipment</h2>
+    <div class="card-container">
+
+      <div class="lab-card">
+        <img src="Microscope.jpg" alt="Microscope" />
+        <h3>Microscope</h3>
+        <p>Powerful compound microscope for Biology lab.</p>
+        <button class="add-cart" data-name="Microscope">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Digital Voltmeter.png" alt="Voltmeter" />
+        <h3>Digital Voltmeter</h3>
+        <p>Handheld digital meter for Physics experiments.</p>
+        <button class="add-cart" data-name="Digital Voltmeter">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Beaker Set.jpg" alt="Beaker" />
+        <h3>Beaker Set</h3>
+        <p>Durable glass beakers used in Chemistry labs.</p>
+        <button class="add-cart" data-name="Beaker Set">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Dissecting Kit.png" alt="Dissecting Kit" />
+        <h3>Dissecting Kit</h3>
+        <p>Includes scalpel, forceps, scissors, and pins.</p>
+        <button class="add-cart" data-name="Dissecting Kit">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Petri Dish.jpg" alt="Petri Dish" />
+        <h3>Petri Dish</h3>
+        <p>Used for microbial culture growth.</p>
+        <button class="add-cart" data-name="Petri Dish">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Centrifuge.jpg" alt="Centrifuge" />
+        <h3>Centrifuge</h3>
+        <p>Separates substances by spinning rapidly.</p>
+        <button class="add-cart" data-name="Centrifuge">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Test Tube Rack.jpg" alt="Test Tube Rack" />
+        <h3>Test Tube Rack</h3>
+        <p>Holds test tubes upright during experiments.</p>
+        <button class="add-cart" data-name="Test Tube Rack">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Ammeter.png" alt="Ammeter" />
+        <h3>Ammeter</h3>
+        <p>Measures electric current in amperes.</p>
+        <button class="add-cart" data-name="Ammeter">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Stopwatch.png" alt="Stopwatch" />
+        <h3>Stopwatch</h3>
+        <p>Used to measure time intervals accurately.</p>
+        <button class="add-cart" data-name="Stopwatch">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Vernier Caliper.png" alt="Vernier Caliper" />
+        <h3>Vernier Caliper</h3>
+        <p>Used to measure length with precision.</p>
+        <button class="add-cart" data-name="Vernier Caliper">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Pendulum Set.jpg" alt="Pendulum Set" />
+        <h3>Pendulum Set</h3>
+        <p>Used in experiments involving oscillations.</p>
+        <button class="add-cart" data-name="Pendulum Set">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Burette.jpg" alt="Burette" />
+        <h3>Burette</h3>
+        <p>Used for titration in quantitative analysis.</p>
+        <button class="add-cart" data-name="Burette">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Conical Flask.jpg" alt="Conical Flask" />
+        <h3>Conical Flask</h3>
+        <p>Flask with conical body and cylindrical neck.</p>
+        <button class="add-cart" data-name="Conical Flask">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Test Tubes.png" alt="Test Tubes" />
+        <h3>Test Tubes</h3>
+        <p>Used for holding, mixing or heating small amounts.</p>
+        <button class="add-cart" data-name="Test Tubes">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="pH Meter.png" alt="pH Meter" />
+        <h3>pH Meter</h3>
+        <p>Measures the acidity or alkalinity of solutions.</p>
+        <button class="add-cart" data-name="pH Meter">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Funnel.jpg" alt="Funnel" />
+        <h3>Funnel</h3>
+        <p>Used for pouring liquids into containers.</p>
+        <button class="add-cart" data-name="Funnel">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Thermometer.png" alt="Thermometer" />
+        <h3>Thermometer</h3>
+        <p>Measures temperature in experiments.</p>
+        <button class="add-cart" data-name="Thermometer">Add to booking Cart</button>
+      </div>
+
+      <div class="lab-card">
+        <img src="Tripod Stand.png" alt="Tripod Stand" />
+        <h3>Tripod Stand</h3>
+        <p>Holds apparatus over Bunsen burners.</p>
+        <button class="add-cart" data-name="Tripod Stand">Add to booking Cart</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- add to booking card inside eka -->
+  <div id="booking-modal" style="display: none; position: fixed; top: 0; left: 0; 
+    width: 100%; height: 100%; background: rgba(0,0,0,0.6); justify-content: center; align-items: center;">
+    <div style="background: #fff; padding: 30px; border-radius: 10px; text-align: center; width: 300px;">
+      <h3>Select Date & Time</h3>
+      <input type="date" id="booking-date" required><br><br>
+      <input type="time" id="booking-time" required><br><br>
+      <button id="confirm-booking-btn" class="btn-download">Confirm</button>
+      <button id="cancel-booking-btn" style="margin-left: 10px;">Cancel</button>
+    </div>
+  </div>
+
+
+  <footer class="footer">
+    <p>&copy; 2025 Quantum Lab - All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equipment - Quantum Lab</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+
+  <header class="navbar">
+    <div class="container">
+      <h1 class="logo">Quantum Labs</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="equipment.html" class="active">Equipment</a></li>
+          <li><a href="booking.html">Booking</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <section class="home-intro animate-on-scroll">
+    <h2>Available Equipment</h2>
+    <p>Browse equipment by category: Physics, Chemistry, or Biology. View availability and details.</p>
+
+    <div class="card-container">
+      <div class="lab-card">
+        <img src="biology.jpg" alt="Biology Equipment" />
+        <h3>Biology</h3>
+        <a href="#" class="btn-download view-equipment-btn" data-category="biology">View Equipment</a>
+      </div>
+
+      <div class="lab-card">
+        <img src="physics.jpg" alt="Physics Equipment" />
+        <h3>Physics</h3>
+        <a href="#" class="btn-download view-equipment-btn" data-category="physics">View Equipment</a>
+      </div>
+
+      <div class="lab-card">
+        <img src="chemistry.jpg" alt="Chemistry Equipment" />
+        <h3>Chemistry</h3>
+        <a href="#" class="btn-download view-equipment-btn" data-category="chemistry">View Equipment</a>
+      </div>
+    </div>
+  </section>
+
+
+  <div id="equipment-lists" style="margin: 40px auto; max-width: 900px;">
+    <div id="biology-equipment" class="equipment-category" style="display: none;">
+      <h3>Biology Equipment</h3>
+      <ul>
+        <li>Microscope</li>
+        <li>Prepared Slides Set</li>
+        <li>Dissection Kit</li>
+        <li>Petri Dish Set</li>
+        <li>Mini Centrifuge</li>
+      </ul>
+    </div>
+
+    <div id="physics-equipment" class="equipment-category" style="display: none;">
+      <h3>Physics Equipment</h3>
+      <ul>
+        <li>Digital Voltmeter</li>
+        <li>Oscilloscope</li>
+        <li>Laser Experiment Kit</li>
+        <li>Thermal Sensor</li>
+      </ul>
+    </div>
+
+    <div id="chemistry-equipment" class="equipment-category" style="display: none;">
+      <h3>Chemistry Equipment</h3>
+      <ul>
+        <li>Beaker Set</li>
+        <li>Test Tubes</li>
+        <li>Burette</li>
+        <li>Pipette</li>
+        <li>Chemical Reagents Kit</li>
+      </ul>
+    </div>
+  </div>
+
+ 
+  <footer class="footer">
+    <p>&copy; 2025 Quantum Lab - All rights reserved.</p>
+  </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
